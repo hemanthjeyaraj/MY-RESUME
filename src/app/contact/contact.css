@@ -1,0 +1,27 @@
+.contact{
+padding:50px;
+background:#ffffff;
+}
+
+.contact h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.contact-card{
+max-width:600px;
+margin:auto;
+background:#f4f4f4;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+.contact p{
+margin-bottom:10px;
+}
+
+.contact a{
+color:blue;
+text-decoration:none;
+}

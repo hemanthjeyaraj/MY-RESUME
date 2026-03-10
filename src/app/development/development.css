@@ -1,0 +1,28 @@
+.development{
+padding:50px;
+background:#f4f4f4;
+}
+
+
+.development h2{
+text-align:center;
+margin-bottom:30px;
+}
+
+.dev-card{
+background:white;
+padding:20px;
+border-radius:10px;
+margin-bottom:20px;
+max-width:900px;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+.dev-card ul{
+padding-left:18px;
+}
+
+.dev-card li{
+margin-bottom:8px;
+}
